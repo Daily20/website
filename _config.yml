@@ -25,7 +25,7 @@ your_link                                 :
 your_city                                 :                                 
 email_address                             : 
 facebook_username                         :                                           
-instagram_username                        : daily20app
+instagram_username                        : 
 twitter_username                          : 
 github_username                           : 
 youtube_username                          : 
@@ -40,23 +40,23 @@ features                                  :
     fontawesome_icon_name                 : hourglass
 
   - title                                 : Easy To Follow
-    description                           : No crazy exercises you''ve never seen before. Just the fundamentals of fitness in an accessible package.
+    description                           : "No crazy exercises you've never seen before. Just the fundamentals of fitness in an accessible package."
     fontawesome_icon_name                 : calendar-check
 
   - title                                 : All Kinds of Workouts
     description                           : From weightlifting to running, both outdoors and indoors, and many more.
-    fontawesome_icon_name                 : person-running
+    fontawesome_icon_name                 : dumbbell
     
   - title                                 : Watch Your Calories
     description                           : Determine your calorie needs and track what you eat with a food catalog in the millions.
-    fontawesome_icon_name                 : apple-whole
+    fontawesome_icon_name                 : apple
 
   - title                                 : Absolute Privacy
     description                           : No logins. No tracking. Your personal information is none of my business and belongs to you.
     fontawesome_icon_name                 : lock
 
   - title                                 : Indie Owned and Operated
-    description                           : I''m there if you need any help or have any feature requests. Your support goes a long way!
+    description                           : "I'm there if you need any help or have any feature requests. Your support goes a long way!"
     fontawesome_icon_name                 : hand-spock
 
 
