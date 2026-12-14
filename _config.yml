@@ -47,9 +47,17 @@ features                                  :
     description                           : Look forward to exercising while catching up on your favorite shows, music, or podcasts!
     fontawesome_icon_name                 : tv
 
-  - title                                 : All Kinds of Workouts
-    description                           : Work out in a variety of ways. From weightlifting to running, both outdoors and indoors.
-    fontawesome_icon_name                 : dumbbell
+  - title                                 : No Place Like Home
+    description                           : Exercise from the comfort and privacy of your own home. No gym required. Equipment optional.
+    fontawesome_icon_name                 : house
+
+  - title                                 : Work Out Your Way
+    description                           : Over half a dozen workout types, including weightlifting, outdoor running, and treadmill.
+    fontawesome_icon_name                 : heart
+
+  - title                                 : Measure Your Progress
+    description                           : Track your gains as you get stronger. Track your losses as you shed those pounds.
+    fontawesome_icon_name                 : chart-line
     
   - title                                 : Watch Your Calories
     description                           : Determine your calorie needs and track what you eat with a food catalog in the millions.
