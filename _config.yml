@@ -2,7 +2,7 @@
 page_title                                :                                           # Automatically populates with app name if not set and if iOS app ID is set. Otherwise enter manually.
 
 # App Info
-ios_app_id                                : 1529123885                                # Required. Enter iOS app ID to automatically populate name, price and icons (e.g. 718043190).
+ios_app_id                                : 1174078549                                # Required. Enter iOS app ID to automatically populate name, price and icons (e.g. 718043190).
 ios_app_country                           : us                                        # Required outside USA. Enter 2 letter country code as in https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2
 
 appstore_link                             :                                           # Automatically populates if not set and if iOS app ID is set. Otherwise enter manually.
@@ -43,8 +43,12 @@ features                                  :
     description                           : "No crazy exercises you've never seen before. Just the fundamentals of fitness in an accessible package."
     fontawesome_icon_name                 : calendar-check
 
+  - title                                 : Pair With Something You Enjoy
+    description                           : Look forward to exercising while catching up on your favorite shows, music, or podcasts!
+    fontawesome_icon_name                 : tv
+
   - title                                 : All Kinds of Workouts
-    description                           : From weightlifting to running, both outdoors and indoors, and many more.
+    description                           : Work out in a variety of ways. From weightlifting to running, both outdoors and indoors.
     fontawesome_icon_name                 : dumbbell
     
   - title                                 : Watch Your Calories
