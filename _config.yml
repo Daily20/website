@@ -49,7 +49,7 @@ features                                  :
 
   - title                                 : No Place Like Home
     description                           : Exercise from the comfort and privacy of your own home. No gym required. Equipment optional.
-    fontawesome_icon_name                 : house
+    fontawesome_icon_name                 : home
 
   - title                                 : Work Out Your Way
     description                           : Over half a dozen workout types, including weightlifting, outdoor running, and treadmill.
